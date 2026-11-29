@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <div align="center">
 
-<img alt="Angela Zuluaga header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:E0457B,100:C2185B&height=220&section=header&text=Angela%20Echavarr%C3%ADa&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Biology%20%C2%B7%20Bioinformatics%20%C2%B7%20Computational%20Biology&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+<img alt="Angela Zuluaga header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:E0457B,100:C2185B&height=220&section=header&text=Angela%20Zuluaga&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Biology%20%C2%B7%20Bioinformatics%20%C2%B7%20Computational%20Biology&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
 <h1>Hey there, I'm Angela Echavarría Zuluaga 🧬</h1>
 
