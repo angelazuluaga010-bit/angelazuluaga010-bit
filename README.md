@@ -93,11 +93,7 @@
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=angelazuluaga010-bit&background=FFF0F6&ring=C2185B&fire=FF69B4&currStreakLabel=C2185B&currStreakNum=1a1a1a&sideLabels=C2185B&sideNums=1a1a1a&dates=4a4a4a&stroke=F8BBD0&border=FF69B4&border_radius=12" />
 
-  <br/><br/>
-
-  <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=angelazuluaga010-bit&bg_color=FFF0F6&color=1a1a1a&title_color=C2185B&line=C2185B&point=FF69B4&area=true&area_color=F8BBD0&hide_border=true&radius=12&custom_title=Contribution%20Graph" width="100%" />
-</div>
-
+  
 <br/>
 
 <!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
