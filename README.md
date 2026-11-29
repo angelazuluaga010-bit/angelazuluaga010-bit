@@ -92,8 +92,8 @@
 
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=angelazuluaga010-bit&background=FFF0F6&ring=C2185B&fire=FF69B4&currStreakLabel=C2185B&currStreakNum=1a1a1a&sideLabels=C2185B&sideNums=1a1a1a&dates=4a4a4a&stroke=F8BBD0&border=FF69B4&border_radius=12" />
+</div>
 
-  
 <br/>
 
 <!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
