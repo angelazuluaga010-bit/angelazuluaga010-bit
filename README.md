@@ -1,9 +1,9 @@
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <div align="center">
 
-<img alt="Angela Echavarría Zuluaga header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:E0457B,100:C2185B&height=220&section=header&text=Angela%20Echavarr%C3%ADa&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Biology%20%C2%B7%20Bioinformatics%20%C2%B7%20Computational%20Biology&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+<img alt="Angela Zuluaga header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:E0457B,100:C2185B&height=220&section=header&text=Angela%20Echavarr%C3%ADa&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Biology%20%C2%B7%20Bioinformatics%20%C2%B7%20Computational%20Biology&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-<h1>Hey there, I'm Angela Echavarría 🧬</h1>
+<h1>Hey there, I'm Angela Echavarría Zuluaga 🧬</h1>
 
 <a href="https://github.com/angelazuluaga010-bit">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF69B4&center=true&vCenter=true&width=640&lines=Biology+Student+%40+Universidad+EAFIT;Bioinformatics+Research+Intern+%40+UdeA;Viral+Genomics+%26+Phylogenetics+(HIV+%C2%B7+MPXV);Dynamical+Systems+Modeler+(p53%E2%80%93Mdm2);Reproducible+Pipelines+in+R+%26+Python" alt="Typing SVG" />
