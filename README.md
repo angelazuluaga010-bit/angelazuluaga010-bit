@@ -36,7 +36,7 @@
 
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="assets/about-me.jpg" alt="Pink fairy illustration" width="100%" />
+      <img src="pink%20navi%20-%20zelda.jpeg" alt="Pink fairy illustration" width="100%" />
     </td>
   </tr>
 </table>
