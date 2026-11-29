@@ -81,7 +81,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=r,py,bash,linux,git,github,rstudio&theme=light" alt="Tech stack" />
+    <"https://skillicons.dev/icons?i=r,py,bash,linux,git,github,rstudio&theme=light" alt="Tech stack" />
   </a>
 </div>
 
@@ -152,7 +152,7 @@ jobs:
 
 <div align="center">
   <a href="mailto:apechavarz@eafit.edu.co">
-    <img src="https://img.shields.io/badge/Email-apechavarz%40eafit.edu.co-FF69B4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C2185B" alt="Email" />
+    <"https://img.shields.io/badge/Email-apechavarz%40eafit.edu.co-FF69B4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C2185B" alt="Email" />
   </a>
   <a href="https://github.com/angelazuluaga010-bit">
     <img src="https://img.shields.io/badge/GitHub-angelazuluaga010--bit-FF69B4?style=for-the-badge&logo=github&logoColor=white&labelColor=C2185B" alt="GitHub" />
